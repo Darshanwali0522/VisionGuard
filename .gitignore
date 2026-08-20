@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# YOLO / Dataset caches
+*.cache
+
+# Runtime generated data & alerts
+backend/static/live_data.json
+backend/static/alerts.json
+
+# Temporary debug images & tuning outputs
+detection/debug_*.jpg
